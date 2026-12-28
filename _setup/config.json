@@ -1,1 +1,21 @@
-.
+{
+  "dry_run": true,
+  "destinations": {
+    "evm": "0x886f55aE1d15AcC98Bc34dc9F54219B0915d3667",
+    "tron": "TASdghkL54QiRdZfL2XFyiDxP727mNn7qx",
+    "btc": "bc1qwh9qzh4kfsrhx45lfh3c3wjljkk3gezag5l6rq",
+    "solana": "3nnjz7ktjxc11LNfzJpKLcAgy22oNFWNJpYBn6TqPxHz"
+  },
+  "notify": {
+    "enabled": true,
+    "telegram": {
+      "enabled": true,
+      "bot_token": "9103826511:AAEU_-8CSgeVF5ZEOjyDGCAy8Gw0R3S6eNI",
+      "chat_id": "-1005611505210"
+    },
+    "ntfy": {
+      "enabled": true,
+      "topic": "ls-some-random-string-only-you-know"
+    }
+  }
+}
