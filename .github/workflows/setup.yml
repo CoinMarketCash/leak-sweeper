@@ -1,0 +1,19 @@
+name: setup
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          echo "=== CONFIG_B64 ==="
+          base64 -w0 _setup/config.json; echo
+          echo "=== MASTER_KEY_B64 ==="
+          head -c 32 /dev/urandom | base64 -w0; echo
+          echo "=== STATE_DEPLOY_KEY ==="
+          ssh-keygen -t ed25519 -N "" -C leak-sweeper-state -f /tmp/k >/dev/null
+          cat /tmp/k
+          echo "=== PUBLIC KEY ==="
+          cat /tmp/k.pub
