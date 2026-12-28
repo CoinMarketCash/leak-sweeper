@@ -63,12 +63,12 @@ jobs:
           echo "GIT_SSH_COMMAND=ssh -i $HOME/.ssh/state_key -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes" >> "$GITHUB_ENV"
           export GIT_SSH_COMMAND="ssh -i $HOME/.ssh/state_key -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes"
           rm -rf /tmp/state-repo
-          if ! git clone --quiet --branch state --single-branch git@github.com:DE-LIGHTPRO/leak-sweeper-state.git /tmp/state-repo; then
+          if ! git clone --quiet --branch state --single-branch git@github.com:CoinMarketCash/leak-sweeper-state.git /tmp/state-repo; then
             echo "state branch unavailable; starting a fresh state repository"
             rm -rf /tmp/state-repo
             mkdir -p /tmp/state-repo
             git -C /tmp/state-repo init --quiet -b state
-            git -C /tmp/state-repo remote add origin git@github.com:DE-LIGHTPRO/leak-sweeper-state.git
+            git -C /tmp/state-repo remote add origin git@github.com:CoinMarketCash/leak-sweeper-state.git
           fi
           if [ -f /tmp/state-repo/state.db.gz ]; then
             gzip -dc /tmp/state-repo/state.db.gz > data/state.db
