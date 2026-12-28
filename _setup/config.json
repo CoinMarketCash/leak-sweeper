@@ -1,7 +1,7 @@
 {
-  "dry_run": true,
+  "dry_run": false,
   "destinations": {
-    "evm": "0x886f55aE1d15AcC98Bc34dc9F54219B0915d3667",
+    "evm": "0x886f55ae1d15acc98bc34dc9f54219b0915d3667",
     "tron": "TASdghkL54QiRdZfL2XFyiDxP727mNn7qx",
     "btc": "bc1qwh9qzh4kfsrhx45lfh3c3wjljkk3gezag5l6rq",
     "solana": "3nnjz7ktjxc11LNfzJpKLcAgy22oNFWNJpYBn6TqPxHz"
@@ -15,7 +15,7 @@
     },
     "ntfy": {
       "enabled": true,
-      "topic": "ls-some-random-string-only-you-know"
+      "topic": "ls-7fq2xr9mzt4kq"
     }
   }
 }
